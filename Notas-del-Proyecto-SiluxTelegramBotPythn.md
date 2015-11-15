@@ -1,5 +1,5 @@
 # Nota 1: Nombre Proyecto
 
-## Objetivos Del Proyecto
+## Objetivos
 
-### Herramientas Utilizadas En El Proyecto
+### Herramientas Utilizadas
